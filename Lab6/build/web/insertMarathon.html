@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/Html.html to edit this template
+-->
+<html>
+    <head>
+        <title>TODO supply a title</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+    <body>
+        <form action="processMarathon.jsp" method="POST">
+    IC No: <input type="text" name="icno" required><br>
+    Full Name: <input type="text" name="name" required><br>
+    Category: 
+    <select name="category">
+        <option value="Men Open">Men Open</option>
+        <option value="Women Open">Women Open</option>
+    </select><br>
+    Fee (RM): <input type="number" step="0.01" name="fee" required><br>
+    <input type="submit" value="Register">
+</form>
+    </body>
+</html>
